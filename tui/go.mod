@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/aarock1234/ai v0.4.0
-	github.com/charmbracelet/bubbletea v1.3.10
+	github.com/charmbracelet/bubbletea v1.3.11
 	github.com/charmbracelet/lipgloss v1.1.0
 )
 
